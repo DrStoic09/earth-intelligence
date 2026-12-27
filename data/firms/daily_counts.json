@@ -277,9 +277,14 @@
     "frp_mw_sum": 242034.9
    },
    "2026-12-26": {
-    "detections": 34466,
-    "high_confidence": 1582,
-    "frp_mw_sum": 289545.1
+    "detections": 36218,
+    "high_confidence": 1613,
+    "frp_mw_sum": 295891.8
+   },
+   "2026-12-27": {
+    "detections": 3700,
+    "high_confidence": 15,
+    "frp_mw_sum": 6669.1
    }
   },
   "VIIRS_NOAA21_NRT": {
@@ -559,9 +564,14 @@
     "frp_mw_sum": 260668.5
    },
    "2026-12-26": {
-    "detections": 35170,
-    "high_confidence": 2000,
-    "frp_mw_sum": 326003.0
+    "detections": 38079,
+    "high_confidence": 2038,
+    "frp_mw_sum": 337120.3
+   },
+   "2026-12-27": {
+    "detections": 2965,
+    "high_confidence": 56,
+    "frp_mw_sum": 15202.3
    }
   }
  },
@@ -570,6 +580,6 @@
   "nature": "Satellite observation (VIIRS active-fire detections, near real time)",
   "unit": "detections per UTC day; FRP in MW",
   "limitations": "Detections are thermal anomalies, not burned area; NRT values may be revised.",
-  "updated_utc": "2026-12-26T21:50:01Z"
+  "updated_utc": "2026-12-27T05:45:16Z"
  }
 }
